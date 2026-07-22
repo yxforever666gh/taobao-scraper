@@ -1,0 +1,30 @@
+# Browser sessions and profiles
+.playwright-cli/
+.playwright-profile/
+playwright-profiles/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Node.js
+node_modules/
+
+# Runtime data and generated artifacts
+data/
+logs/
+archive/
+tmp_badges/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

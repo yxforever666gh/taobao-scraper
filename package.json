@@ -1,0 +1,9 @@
+{
+  "name": "taobao-manual-comment-monitor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Read-only Playwright CLI dependency for the Taobao/Tmall manual comment monitor",
+  "dependencies": {
+    "@playwright/cli": "0.1.17"
+  }
+}
